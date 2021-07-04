@@ -11,5 +11,5 @@ Welcome to the dar-backup wiki
 
 ## egrep, sed, cut...
 
-dar -l  ~/mnt/dar/TEST/pj-homedir_FULL_2021-07-04  -ay -g "dba/Computer" |egrep -v "d[-rw][-rw]"| sed '1,2d'|cut -c45-|cut -f 3,5
+dar -l  ~/mnt/dar/TEST/pj-homedir_FULL_2021-07-04  -ay -g "dba/Computer" |egrep -v "d[-rw][-rw]"| sed '1,2d'|cut -c45-|cut -f 3,5|tail -n 100
 
