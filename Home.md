@@ -5,6 +5,8 @@ Welcome to the dar-backup wiki
 
 # grep "dar -l"
 
-dar -l  ~/mnt/dar/TEST/pj-homedir_FULL_2021-07-04  -ay -g "dba/Computer" -T normal|egrep " [d-][r-][w-][x-][r-][w-][x-][r-][w-][x-]\s+\w+\s+\w+\s+([0-9]+)" -o
+Find files only:
+ 
+dar -l  ~/mnt/dar/TEST/pj-homedir_FULL_2021-07-04  -ay -g "dba/Computer" -T normal|egrep " [-][r-][w-][x-][r-][w-][x-][r-][w-][x-]\s+\w+\s+\w+\s+([0-9]+)" -o
 
 
